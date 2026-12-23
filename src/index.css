@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *))
+
+/* 
+@font-face {
+  font-family:"Vazirmatn" ;
+  src: url(../public/font/Vazirmatn-FD-Regular.woff2);
+}
+
+* {
+  font-family: "vazirmatn";
+} */
