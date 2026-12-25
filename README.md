@@ -1,75 +1,150 @@
-# React + TypeScript + Vite
+# NEXA DIGITAL
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Modern Digital Experiences Through Creative Design & Development
 
-Currently, two official plugins are available:
+![NEXA DIGITAL Desktop Homepage](docs/screenshots/nexa-desktop-home.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Demo:** [Visit NEXA DIGITAL](https://nexa-digital-87vgnz5ml-paradises-projects-cbe2e849.vercel.app)
 
-## React Compiler
+**GitHub Repository:** [Paradise1373/nexa-digital](https://github.com/Paradise1373/nexa-digital)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## About The Project
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+NEXA DIGITAL is a self-initiated portfolio concept for a modern digital creative agency.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+The project was developed to demonstrate frontend development skills through a modern, responsive, and interactive website.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+It focuses on clean UI design, reusable React components, responsive layouts, and a user-friendly experience.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Key Features
 
+- Fully responsive design for desktop, tablet, and mobile.
+- Light and dark theme support.
+- Interactive navigation with a responsive mobile menu.
+- Dedicated Services, Projects, About, and Contact sections.
+- Functional contact form integrated with Formspree.
+- Form validation and submission feedback.
+- Optimized images using the WebP format.
+- Basic SEO and accessibility improvements.
+- Production deployment with Vercel.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User interface development |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
+| Tailwind CSS | Responsive styling |
+| Lucide React | Interface icons |
+| Formspree | Contact form integration |
+| Sharp | Image optimization |
+| Git & GitHub | Version control |
+| Vercel | Deployment |
+
+## Screenshots
+
+### Desktop Homepage
+
+![NEXA Desktop Homepage](docs/screenshots/nexa-desktop-home.png)
+
+### Mobile Homepage
+
+![NEXA Mobile Homepage](docs/screenshots/nexa-mobile-home.png)
+
+### Services
+
+![NEXA Services](docs/screenshots/nexa-services.png)
+
+### Projects
+
+![NEXA Projects](docs/screenshots/nexa-projects.png)
+
+### About
+
+![NEXA About](docs/screenshots/nexa-about.png)
+
+### Contact
+
+![NEXA Contact](docs/screenshots/nexa-contact.png)
+
+## My Role
+
+**Independent Frontend Developer**
+
+I independently developed this project, taking responsibility for:
+
+- Building reusable React components.
+- Implementing responsive layouts.
+- Developing interactive navigation and theme switching.
+- Integrating and validating the contact form.
+- Optimizing website images.
+- Improving basic SEO and accessibility.
+- Managing version control with Git and GitHub.
+- Building and deploying the production website.
+
+## Project Structure
+
+```text
+nexa-digital/
+├── docs/
+│   └── screenshots/
+├── public/
+│   └── images/
+├── scripts/
+├── src/
+│   ├── components/
+│   ├── App.tsx
+│   └── index.css
+├── CASE_STUDY.md
+├── README.md
+└── package.json
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Clone the repository
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/Paradise1373/nexa-digital.git
 ```
+
+### 2. Navigate to the project directory
+
+```bash
+cd nexa-digital
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Create a production build
+
+```bash
+npm run build
+```
+
+## Project Documentation
+
+For more details about the development process, technical decisions, challenges, and implementation, see the [NEXA DIGITAL Case Study](CASE_STUDY.md).
+
+## Project Status
+
+**Completed and Deployed**
+
+NEXA DIGITAL is a self-initiated portfolio project created for learning, professional development, and showcasing frontend development capabilities.
+
+---
+
+**Designed & Developed with care by NEXA DIGITAL.**
